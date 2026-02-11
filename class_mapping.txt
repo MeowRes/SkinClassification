@@ -1,0 +1,7 @@
+akiec -> PreCancerous
+bcc -> SkinCancer
+mel -> SkinCancer
+bkl -> Benign
+df -> Benign
+nv -> Benign
+vasc -> Vascular
